@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools==75.8.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ponte-agente-a2a"
+version = "1.0.0"
+requires-python = ">=3.10"
+dependencies = ["mcp==2.0.0"]
+
+[tool.setuptools]
+py-modules = ["server"]
